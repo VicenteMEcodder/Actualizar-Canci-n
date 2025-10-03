@@ -1,0 +1,5 @@
+com\vicentemilla\canciones\comVicenteMillaServicios\ServicioCanciones.class
+com\vicentemilla\canciones\ServletInitializer.class
+com\vicentemilla\canciones\CancionesApplication.class
+com\vicentemilla\canciones\comVicentemillaRepositorios\RepositorioCanciones.class
+com\vicentemilla\canciones\comVicenteMillaModelos\Cancion.class

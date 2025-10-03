@@ -1,0 +1,2 @@
+- [ ] Remover el método @DeleteMapping("/eliminar/{id}") duplicado en ControladorCanciones.java
+- [ ] Cambiar el parámetro de procesarEliminarCancion de {idCancion} a {id} para consistencia
